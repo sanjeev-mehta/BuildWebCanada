@@ -14,6 +14,7 @@ import photographyHome from '../Assets/photography-hero-original.png';
 import artisanHome from '../Assets/artisan-template-home.png';
 
 const templates = [
+  { name: 'Lincoln Pharmacy', eyebrow: 'Health & wellness', accent: 'sky', icon: '✚', image: '/templates/lincoln-pharmacy/art/hero.webp', description: 'A caring, modern pharmacy experience designed around prescriptions, travel health, and everyday wellness.', path: '/templates/lincoln-pharmacy/' },
   { name: 'Restaurant', eyebrow: 'Dining & hospitality', accent: 'terracotta', icon: '✦', image: restaurantHome, description: 'A warm, conversion-focused menu and reservation experience for memorable local dining.' },
   { name: 'Italian Restaurant', eyebrow: 'Dining & hospitality', accent: 'italian', icon: '✦', image: italianHome, description: 'A warm, elevated Italian & Eritrean dining experience built to turn hungry visitors into regulars.' },
   { name: 'Cleaning', eyebrow: 'Home services', accent: 'sky', icon: '✳', image: cleaningHome, description: 'A polished service site that makes it simple to request a quote and book a clean.' },
@@ -53,8 +54,8 @@ const WebTemplates = () => (
             <p>{template.eyebrow}</p>
             <div className="template-heading"><span>{template.icon}</span><h2>{template.name}</h2></div>
             <p className="template-description">{template.description}</p>
-            <Link onClick={(event) => { if (template.name === 'Artisan Home Services') { event.preventDefault(); window.location.assign('/templates/artisan/'); } }} to={template.name === 'Artisan Home Services' ? '/templates/artisan/' : template.name === 'Restaurant' ? '/web-templates/restaurant' : template.name === 'Italian Restaurant' ? '/web-templates/italian-restaurant' : template.name === 'Cleaning' ? '/web-templates/cleaning' : template.name === 'Construction' ? '/web-templates/construction' : template.name === 'Renovation' ? '/web-templates/renovation' : template.name === 'Tattoo Artist' ? '/web-templates/tattoo-artist' : template.name === 'Salon' ? '/web-templates/salon' : template.name === 'Maple Liquor' ? '/web-templates/liquor-store' : template.name === 'Photography' ? '/web-templates/photography' : '/#contact'}>
-              {['Restaurant', 'Italian Restaurant', 'Cleaning', 'Construction', 'Renovation', 'Artisan Home Services', 'Tattoo Artist', 'Salon', 'Maple Liquor', 'Photography'].includes(template.name) ? 'View demo' : 'Customize this template'} <span>→</span>
+            <Link onClick={(event) => { if (template.path || template.name === 'Artisan Home Services') { event.preventDefault(); window.location.assign(template.path || '/templates/artisan/'); } }} to={template.path || (template.name === 'Artisan Home Services' ? '/templates/artisan/' : template.name === 'Restaurant' ? '/web-templates/restaurant' : template.name === 'Italian Restaurant' ? '/web-templates/italian-restaurant' : template.name === 'Cleaning' ? '/web-templates/cleaning' : template.name === 'Construction' ? '/web-templates/construction' : template.name === 'Renovation' ? '/web-templates/renovation' : template.name === 'Tattoo Artist' ? '/web-templates/tattoo-artist' : template.name === 'Salon' ? '/web-templates/salon' : template.name === 'Maple Liquor' ? '/web-templates/liquor-store' : template.name === 'Photography' ? '/web-templates/photography' : '/#contact')}>
+              {['Lincoln Pharmacy', 'Restaurant', 'Italian Restaurant', 'Cleaning', 'Construction', 'Renovation', 'Artisan Home Services', 'Tattoo Artist', 'Salon', 'Maple Liquor', 'Photography'].includes(template.name) ? 'View demo' : 'Customize this template'} <span>→</span>
             </Link>
           </div>
         </article>
