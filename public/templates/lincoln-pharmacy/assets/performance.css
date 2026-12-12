@@ -1,0 +1,15 @@
+/* Skip layout and paint work for long, off-screen page sections. */
+@supports (content-visibility:auto){
+  main > .section,
+  main > section:not(.unified-hero),
+  #patient-safety,
+  #newsletter,
+  .patient-testimonials,
+  .health-journal{
+    content-visibility:auto;
+    contain-intrinsic-size:auto 860px;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important}
+}

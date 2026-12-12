@@ -1,0 +1,165 @@
+key,english,translate,notes
+nav.services,Services,Yes,Navigation label
+nav.doctor_visits,Doctor visit options,Yes,Navigation label
+nav.travel_clinic,Travel clinic,Yes,Navigation label
+nav.about,About,Yes,Navigation label
+nav.contact,Contact,Yes,Navigation label
+nav.search,Search services,Yes,Button label
+nav.ask_doctor,Ask about doctor visits,Yes,Button label
+hero.eyebrow,"COQUITLAM, BRITISH COLUMBIA · EST. 2006",Yes,Hero label
+hero.title,"Your neighbourhood pharmacy in Coquitlam.",Yes,Hero title
+hero.description,"For nearly two decades, Lincoln Pharmacy has offered personal prescription support, trusted pharmacist advice and everyday convenience for our community.",Yes,Hero description
+hero.delivery_title,Free local delivery,Yes,Hero benefit label
+hero.delivery_text,Prescription delivery across Coquitlam.,Yes,Hero benefit text
+hero.primary_cta,Submit your prescription online,Yes,Hero button
+hero.secondary_cta,Book a vaccine appointment,Yes,Hero button
+hero.refill_cta,Refill prescription,Yes,Hero button
+care.eyebrow,More ways to care,Yes,Section label
+care.title,"Small steps. Better everyday health.",Yes,Section title
+care.description,"Learn about pharmacy care options. Ask our team which services are available for you.",Yes,Section description
+care.blister.title,Blister packaging,Yes,Service title
+care.blister.description,A simpler medication routine.,Yes,Service description
+care.compounding.title,Compounding,Yes,Service title
+care.compounding.description,Learn about customized medications.,Yes,Service description
+care.smoking.title,Smoking cessation,Yes,Service title
+care.smoking.description,Take the next step toward quitting.,Yes,Service description
+care.vaccination.title,Vaccination,Yes,Service title
+care.vaccination.description,Explore routine immunization options.,Yes,Service description
+care.diabetes.title,Diabetes support,Yes,Service title
+care.diabetes.description,Learn about monitoring and medication support.,Yes,Service description
+care.medication_review.title,Medication review,Yes,Service title
+care.medication_review.description,Discuss your medication questions.,Yes,Service description
+care.note,"Educational guides. Confirm local availability, eligibility and fees before arranging care.",Yes,Section note
+travel.eyebrow,Coquitlam Travel Clinic,Yes,Section label
+travel.title,"Go further. Travel prepared.",Yes,Section title
+travel.description,"Travel health consultations include itinerary review, immunization history, allergy checks and personalized vaccine recommendations.",Yes,Section description
+travel.cta,Visit travel clinic,Yes,Button label
+travel.delivery_label,Patient benefit,Yes,Offer ticker label
+travel.delivery_message,Free local prescription delivery,Yes,Offer ticker message
+travel.delivery_location,Available across Coquitlam,Yes,Offer ticker message
+travel.delivery_cta,Ask about delivery,Yes,Offer ticker link
+products.eyebrow,The everyday edit,Yes,Section label
+products.title,"Recognizable OTC essentials. Choose with confidence.",Yes,Section title
+products.description,A curated view of common non-prescription products for everyday care.,Yes,Section description
+products.filter_all,All,Yes,Category filter
+products.filter_pain,Pain & fever,Yes,Category filter
+products.filter_allergy,Allergy care,Yes,Category filter
+products.filter_cold,Cold & nasal care,Yes,Category filter
+products.filter_digestive,Digestive care,Yes,Category filter
+products.filter_skin,Skin care,Yes,Category filter
+products.price,Price,Yes,Product label
+products.back,Back to products,Yes,Product modal button
+product.tylenol.name,TYLENOL® Extra Strength,No,Brand and product name
+product.tylenol.format,500 mg · 100 caplets,No,Product format
+product.tylenol.description,Acetaminophen caplets for temporary relief of pain and fever.,Yes,Product description
+product.tylenol.active,Active ingredient,Yes,Product fact label
+product.tylenol.active_value,Acetaminophen 500 mg per caplet,No,Medical product information
+product.tylenol.pack,Pack size,Yes,Product fact label
+product.tylenol.pack_value,100 caplets,No,Product format
+product.tylenol.suitable,Suitable for,Yes,Product fact label
+product.tylenol.suitable_value,Adults and children 12 years and over,Yes,Product detail
+product.tylenol.note,Do not combine with other products containing acetaminophen. Follow the package directions.,Yes,Safety note
+product.reactine.name,REACTINE® Extra Strength,No,Brand and product name
+product.reactine.format,10 mg · 30 tablets,No,Product format
+product.reactine.description,Cetirizine hydrochloride tablets for common seasonal and indoor allergy symptoms.,Yes,Product description
+product.reactine.active,Active ingredient,Yes,Product fact label
+product.reactine.active_value,Cetirizine hydrochloride 10 mg,No,Medical product information
+product.reactine.pack,Pack size,Yes,Product fact label
+product.reactine.pack_value,30 tablets,No,Product format
+product.reactine.relief,Relief,Yes,Product fact label
+product.reactine.relief_value,Up to 24-hour allergy relief,Yes,Product detail
+product.reactine.note,Check the package directions and speak with a pharmacist if you have questions about other medicines.,Yes,Safety note
+product.hydrasense.name,hydraSense® Full Stream,No,Brand and product name
+product.hydrasense.format,100 mL nasal spray,No,Product format
+product.hydrasense.description,A preservative-free saline spray for daily nasal care and congestion relief.,Yes,Product description
+product.hydrasense.formula,Formula,Yes,Product fact label
+product.hydrasense.formula_value,Natural-source sterile seawater,Yes,Product detail
+product.hydrasense.pack,Pack size,Yes,Product fact label
+product.hydrasense.pack_value,100 mL,No,Product format
+product.hydrasense.free_from,Free from,Yes,Product fact label
+product.hydrasense.free_from_value,"Medication, preservatives and chemical additives",Yes,Product detail
+product.hydrasense.note,Use as directed on the package. Ask a pharmacist if you are unsure which nasal-care option is best for you.,Yes,Safety note
+product.tums.name,TUMS® Regular Strength,No,Brand and product name
+product.tums.format,500 mg · 150 tablets,No,Product format
+product.tums.description,"Chewable calcium carbonate tablets for occasional heartburn, acid indigestion and sour stomach.",Yes,Product description
+product.tums.active,Active ingredient,Yes,Product fact label
+product.tums.active_value,Calcium carbonate 500 mg per tablet,No,Medical product information
+product.tums.pack,Pack size,Yes,Product fact label
+product.tums.pack_value,150 chewable tablets,No,Product format
+product.tums.flavour,Flavour,Yes,Product fact label
+product.tums.flavour_value,Peppermint,Yes,Product detail
+product.tums.note,Follow the package directions. Ask your pharmacist about spacing this product from other medicines.,Yes,Safety note
+product.vaseline.name,Vaseline® Original Jelly,No,Brand and product name
+product.vaseline.format,100 g,No,Product format
+product.vaseline.description,Triple-purified petroleum jelly for dry skin and everyday skin protection.,Yes,Product description
+product.vaseline.formula,Formula,Yes,Product fact label
+product.vaseline.formula_value,100% pure petroleum jelly,No,Product detail
+product.vaseline.pack,Pack size,Yes,Product fact label
+product.vaseline.pack_value,100 g,No,Product format
+product.vaseline.skin_type,Skin type,Yes,Product fact label
+product.vaseline.skin_type_value,Suitable for dry and sensitive skin,Yes,Product detail
+product.vaseline.note,For external use. Apply as needed to clean, dry skin.,Yes,Safety note
+services.eyebrow,Everyday care,Yes,Section label
+services.title,"Less complexity. More care.",Yes,Section title
+services.description,The essentials of your health thoughtfully brought together.,Yes,Section description
+services.refills,Prescription refills,Yes,Service title
+services.refills_description,Keep your everyday care on track.,Yes,Service description
+services.refills_cta,Refill a prescription,Yes,Button label
+services.transfer,Transfer prescriptions,Yes,Service title
+services.transfer_description,Make the switch to your neighbourhood pharmacy.,Yes,Service description
+services.transfer_cta,Transfer a prescription,Yes,Button label
+services.consultations,Pharmacist consultations,Yes,Service title
+services.consultations_description,Get guidance on your medications and health.,Yes,Service description
+services.consultations_cta,Talk to a pharmacist,Yes,Button label
+doctors.eyebrow,Connected care,Yes,Section label
+doctors.title,"The right care. Closer to you.",Yes,Section title
+doctors.description,Looking for a doctor? Contact our pharmacy to ask about available care options. Online doctor booking is not currently offered through this prototype.,Yes,Section description
+doctors.cta,Ask about doctor visits,Yes,Button label
+about.eyebrow,People first,Yes,Section label
+about.title,Your local care team.,Yes,Section title
+about.description,A neighbourhood pharmacy in Coquitlam here to help with prescription management and medication questions.,Yes,Section description
+about.cta,Speak with our team,Yes,Button label
+faq.eyebrow,Good to know,Yes,Section label
+faq.title,"Questions? We can help.",Yes,Section title
+faq.refill_question,How do I request a prescription refill or transfer?,Yes,FAQ question
+faq.appointment_question,How do I request an appointment?,Yes,FAQ question
+faq.travel_question,What should I bring to a travel health consultation?,Yes,FAQ question
+faq.location_question,Where are you located and when are you open?,Yes,FAQ question
+safety.eyebrow,Patient safety,Yes,Section label
+safety.title,Your safety comes first.,Yes,Section title
+safety.description,Know where to turn when you need help. This website is not an emergency or diagnostic service.,Yes,Section description
+safety.emergency,Medical emergency,Yes,Card title
+safety.emergency_text,"Severe chest pain, trouble breathing, signs of stroke or another life-threatening emergency? Call immediately.",Yes,Card text
+safety.advice,Non-emergency health advice,Yes,Card title
+safety.advice_text,HealthLink BC provides health information and advice.,Yes,Card text
+safety.poison,Poisoning or overdose,Yes,Card title
+safety.poison_text,"Contact BC Poison Control immediately if poisoning is suspected. For life-threatening symptoms, call 911.",Yes,Card text
+safety.pharmacy,Pharmacy assistance,Yes,Card title
+safety.pharmacy_text,For routine prescription and medication questions contact our pharmacy.,Yes,Card text
+newsletter.eyebrow,The Lincoln Edit,Yes,Section label
+newsletter.title,"Good health. Great offers.",Yes,Section title
+newsletter.description,Sign up for future pharmacy news and approved offers.,Yes,Section description
+newsletter.email,Your email address,Yes,Form label
+newsletter.cta,Subscribe for offers,Yes,Button label
+newsletter.consent,I agree to receive promotional emails from Lincoln Pharmacy. Unsubscribe anytime.,Yes,Consent label
+testimonials.eyebrow,Patient testimonials,Yes,Section label
+testimonials.title,"Kind words from our community.",Yes,Section title
+testimonials.description,Experiences shared by patients who have visited Lincoln Pharmacy.,Yes,Section description
+testimonials.google,View reviews on Google,Yes,Link label
+journal.eyebrow,Lincoln Pharmacy Journal,Yes,Section label
+journal.title,"Guidance for healthier days.",Yes,Section title
+journal.cta,Explore the journal,Yes,Link label
+journal.featured,Featured reading,Yes,Content label
+journal.featured_title,"Helpful health information, made clear.",Yes,Article title
+journal.everyday,Everyday care,Yes,Content label
+journal.everyday_title,Thoughtful guidance for your pharmacy questions.,Yes,Article title
+journal.travel,Travel health,Yes,Content label
+journal.travel_title,Plan ahead with practical travel wellness resources.,Yes,Article title
+journal.read,Read article,Yes,Link label
+footer.eyebrow,Visit & contact,Yes,Section label
+footer.title,Here when you need us.,Yes,Section title
+footer.directions,Get directions,Yes,Button label
+footer.address,Address,Yes,Contact label
+footer.hours,Hours,Yes,Contact label
+footer.contact,Contact,Yes,Contact label
+footer.accessibility,"Wheelchair accessible · Closed on public holidays. Please call ahead to confirm hours and appointment availability.",Yes,Footer note

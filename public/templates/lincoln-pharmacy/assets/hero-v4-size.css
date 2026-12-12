@@ -1,0 +1,2 @@
+/* Keep the complete animated V4 composition comfortably inside the hero. */
+.unified-hero .hero-art .hero-v4-composition{transform:scale(.78);transform-origin:58% 54%}@media(max-width:760px){.unified-hero .hero-art .hero-v4-composition{transform:scale(.88);transform-origin:center bottom}}
